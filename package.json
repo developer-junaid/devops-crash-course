@@ -1,0 +1,13 @@
+{
+  "name": "devops-crash-course",
+  "version": "1.0.0",
+  "description": "GitHub, GitHub Actions, Docker, Kubernetes, IAC (Infrastructure As Code), Acquisitions (API), JWT Auth, Zod Request Validation, Winston, Arcjet Security, Neon DB + Postgres DB, Drizzle ORM for TS, Jest and Superstate for Automated Testing, ESlinst + Prettier",
+  "main": "index.js",
+  "scripts": {
+    "run": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
