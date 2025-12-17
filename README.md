@@ -1,4 +1,4 @@
-# github-actions-ci-cd
+# github-actions-crash-course
 
 Learned from: https://youtu.be/H5FAxTBuNM8
 
